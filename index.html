@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TradeSecure AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#0D9488', // Teal 600
+              'primary-focus': '#0F766E', // Teal 700
+              'background': '#020617', // Slate 950
+              'surface': '#0F172A', // Slate 900
+              'surface-light': '#1E293B', // Slate 800
+              'text-primary': '#F1F5F9', // Slate 100
+              'text-secondary': '#94A3B8', // Slate 400
+              'accent-blue': '#2563EB',
+              'accent-purple': '#7C3AED',
+              'accent-red': '#DC2626',
+              'accent-green': '#16A34A',
+              'accent-yellow': '#EAB308',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-background text-text-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

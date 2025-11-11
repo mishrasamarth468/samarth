@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TradeSecure AI",
+  "description": "An AI-powered dashboard to detect and counter under and over invoicing in trade finance. The application uses anomaly detection, pattern recognition, and data analytics to flag suspicious transactions for review.",
+  "requestFramePermissions": []
+}
